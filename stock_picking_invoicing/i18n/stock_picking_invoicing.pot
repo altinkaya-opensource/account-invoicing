@@ -23,6 +23,11 @@ msgid "All pickings are not related to your company!"
 msgstr ""
 
 #. module: stock_picking_invoicing
+#: model:res.groups,name:stock_picking_invoicing.group_picking_invoice
+msgid "Can Invoice"
+msgstr ""
+
+#. module: stock_picking_invoicing
 #: model_terms:ir.ui.view,arch_db:stock_picking_invoicing.view_stock_invoice_onshipping
 msgid "Cancel"
 msgstr ""
