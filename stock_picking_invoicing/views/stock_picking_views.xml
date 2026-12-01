@@ -65,7 +65,7 @@
                     attrs="{'invisible': ['|', ('state', '!=', 'done'), ('invoice_state', '!=', '2binvoiced')]}"
                     type="object"
                     class="oe_highlight"
-                    groups="base.group_user"
+                    groups="stock_picking_invoicing.group_picking_invoice"
                 />
             </button>
             <field name="move_ids_without_package" position="attributes">

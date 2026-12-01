@@ -2,7 +2,7 @@
 # License AGPL-3.0 or later (http://www.gnu.org/licenses/agpl.html).
 {
     "name": "Stock Picking Invoicing",
-    "version": "16.0.1.2.0",
+    "version": "16.0.1.2.1",
     "category": "Warehouse Management",
     "author": "Agile Business Group,Odoo Community Association (OCA)",
     "website": "https://github.com/OCA/account-invoicing",
@@ -16,6 +16,7 @@
         "l10n_tr_account_einvoice_base",
     ],
     "data": [
+        "security/stock_picking_invoicing_security.xml",
         "security/ir.model.access.csv",
         "wizards/stock_invoice_onshipping_view.xml",
         "wizards/stock_return_picking_view.xml",
