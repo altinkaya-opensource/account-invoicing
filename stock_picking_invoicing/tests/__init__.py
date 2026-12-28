@@ -3,4 +3,5 @@
 
 from . import common
 from . import test_picking_invoicing
+from . import test_picking_reinvoice
 from . import test_supplier_receipt_link

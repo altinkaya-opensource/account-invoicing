@@ -29,6 +29,7 @@ msgstr ""
 
 #. module: stock_picking_invoicing
 #: model_terms:ir.ui.view,arch_db:stock_picking_invoicing.view_stock_invoice_onshipping
+#: model_terms:ir.ui.view,arch_db:stock_picking_invoicing.view_stock_picking_reinvoice
 msgid "Cancel"
 msgstr ""
 
@@ -134,16 +135,19 @@ msgstr ""
 
 #. module: stock_picking_invoicing
 #: model:ir.model.fields,field_description:stock_picking_invoicing.field_stock_invoice_onshipping__create_uid
+#: model:ir.model.fields,field_description:stock_picking_invoicing.field_stock_picking_reinvoice__create_uid
 msgid "Created by"
 msgstr ""
 
 #. module: stock_picking_invoicing
 #: model:ir.model.fields,field_description:stock_picking_invoicing.field_stock_invoice_onshipping__create_date
+#: model:ir.model.fields,field_description:stock_picking_invoicing.field_stock_picking_reinvoice__create_date
 msgid "Created on"
 msgstr ""
 
 #. module: stock_picking_invoicing
 #: model:ir.model.fields,field_description:stock_picking_invoicing.field_stock_invoice_onshipping__display_name
+#: model:ir.model.fields,field_description:stock_picking_invoicing.field_stock_picking_reinvoice__display_name
 msgid "Display Name"
 msgstr ""
 
@@ -163,6 +167,7 @@ msgstr ""
 
 #. module: stock_picking_invoicing
 #: model:ir.model.fields,field_description:stock_picking_invoicing.field_stock_invoice_onshipping__id
+#: model:ir.model.fields,field_description:stock_picking_invoicing.field_stock_picking_reinvoice__id
 msgid "ID"
 msgstr ""
 
@@ -214,16 +219,19 @@ msgstr ""
 
 #. module: stock_picking_invoicing
 #: model:ir.model.fields,field_description:stock_picking_invoicing.field_stock_invoice_onshipping____last_update
+#: model:ir.model.fields,field_description:stock_picking_invoicing.field_stock_picking_reinvoice____last_update
 msgid "Last Modified on"
 msgstr ""
 
 #. module: stock_picking_invoicing
 #: model:ir.model.fields,field_description:stock_picking_invoicing.field_stock_invoice_onshipping__write_uid
+#: model:ir.model.fields,field_description:stock_picking_invoicing.field_stock_picking_reinvoice__write_uid
 msgid "Last Updated by"
 msgstr ""
 
 #. module: stock_picking_invoicing
 #: model:ir.model.fields,field_description:stock_picking_invoicing.field_stock_invoice_onshipping__write_date
+#: model:ir.model.fields,field_description:stock_picking_invoicing.field_stock_picking_reinvoice__write_date
 msgid "Last Updated on"
 msgstr ""
 
@@ -268,6 +276,7 @@ msgstr ""
 
 #. module: stock_picking_invoicing
 #: model:ir.model.fields.selection,name:stock_picking_invoicing.selection__stock_invoice_onshipping__group__picking
+#: model:ir.model.fields,field_description:stock_picking_invoicing.field_stock_picking_reinvoice__picking_id
 msgid "Picking"
 msgstr ""
 
@@ -307,7 +316,11 @@ msgid "Set to as invoiced"
 msgstr ""
 
 #. module: stock_picking_invoicing
+#. odoo-python
+#: code:addons/stock_picking_invoicing/models/stock_picking.py:0
 #: model_terms:ir.ui.view,arch_db:stock_picking_invoicing.view_picking_form
+#: model_terms:ir.ui.view,arch_db:stock_picking_invoicing.view_stock_picking_reinvoice
+#, python-format
 msgid "Set to be invoiced"
 msgstr ""
 
@@ -541,4 +554,21 @@ msgstr ""
 #: code:addons/stock_picking_invoicing/models/stock_picking.py:0
 #, python-format
 msgid "Search the unbilled receipts with = or != a boolean."
+msgstr ""
+
+#. module: stock_picking_invoicing
+#: model:ir.model,name:stock_picking_invoicing.model_stock_picking_reinvoice
+msgid "Confirm Invoicing a Transfer Again"
+msgstr ""
+
+#. module: stock_picking_invoicing
+#: model:ir.model.fields,field_description:stock_picking_invoicing.field_stock_picking_reinvoice__invoice_names
+msgid "Existing Invoices"
+msgstr ""
+
+#. module: stock_picking_invoicing
+#: model_terms:ir.ui.view,arch_db:stock_picking_invoicing.view_stock_picking_reinvoice
+msgid ""
+"This transfer already has an invoice. If you continue, the same goods can "
+"be invoiced again."
 msgstr ""
