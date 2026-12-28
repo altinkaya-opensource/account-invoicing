@@ -29,6 +29,7 @@ msgstr "Fatura Kesebilir"
 
 #. module: stock_picking_invoicing
 #: model_terms:ir.ui.view,arch_db:stock_picking_invoicing.view_stock_invoice_onshipping
+#: model_terms:ir.ui.view,arch_db:stock_picking_invoicing.view_stock_picking_reinvoice
 msgid "Cancel"
 msgstr "İptal"
 
@@ -134,16 +135,19 @@ msgstr "Fatura oluştur"
 
 #. module: stock_picking_invoicing
 #: model:ir.model.fields,field_description:stock_picking_invoicing.field_stock_invoice_onshipping__create_uid
+#: model:ir.model.fields,field_description:stock_picking_invoicing.field_stock_picking_reinvoice__create_uid
 msgid "Created by"
 msgstr "Oluşturan"
 
 #. module: stock_picking_invoicing
 #: model:ir.model.fields,field_description:stock_picking_invoicing.field_stock_invoice_onshipping__create_date
+#: model:ir.model.fields,field_description:stock_picking_invoicing.field_stock_picking_reinvoice__create_date
 msgid "Created on"
 msgstr "Oluşturuldu"
 
 #. module: stock_picking_invoicing
 #: model:ir.model.fields,field_description:stock_picking_invoicing.field_stock_invoice_onshipping__display_name
+#: model:ir.model.fields,field_description:stock_picking_invoicing.field_stock_picking_reinvoice__display_name
 msgid "Display Name"
 msgstr "Görünüm Adı"
 
@@ -167,6 +171,7 @@ msgstr ""
 
 #. module: stock_picking_invoicing
 #: model:ir.model.fields,field_description:stock_picking_invoicing.field_stock_invoice_onshipping__id
+#: model:ir.model.fields,field_description:stock_picking_invoicing.field_stock_picking_reinvoice__id
 msgid "ID"
 msgstr ""
 
@@ -221,16 +226,19 @@ msgstr "Yevmiye Tipi"
 
 #. module: stock_picking_invoicing
 #: model:ir.model.fields,field_description:stock_picking_invoicing.field_stock_invoice_onshipping____last_update
+#: model:ir.model.fields,field_description:stock_picking_invoicing.field_stock_picking_reinvoice____last_update
 msgid "Last Modified on"
 msgstr "Son Değiştirilme"
 
 #. module: stock_picking_invoicing
 #: model:ir.model.fields,field_description:stock_picking_invoicing.field_stock_invoice_onshipping__write_uid
+#: model:ir.model.fields,field_description:stock_picking_invoicing.field_stock_picking_reinvoice__write_uid
 msgid "Last Updated by"
 msgstr "En Son Güncelleyen"
 
 #. module: stock_picking_invoicing
 #: model:ir.model.fields,field_description:stock_picking_invoicing.field_stock_invoice_onshipping__write_date
+#: model:ir.model.fields,field_description:stock_picking_invoicing.field_stock_picking_reinvoice__write_date
 msgid "Last Updated on"
 msgstr "En Son Güncelleme"
 
@@ -277,6 +285,7 @@ msgstr "İş Ortağı/Ürün"
 
 #. module: stock_picking_invoicing
 #: model:ir.model.fields.selection,name:stock_picking_invoicing.selection__stock_invoice_onshipping__group__picking
+#: model:ir.model.fields,field_description:stock_picking_invoicing.field_stock_picking_reinvoice__picking_id
 msgid "Picking"
 msgstr "Sevk"
 
@@ -316,7 +325,11 @@ msgid "Set to as invoiced"
 msgstr "Faturalanmış olarak ayarla"
 
 #. module: stock_picking_invoicing
+#. odoo-python
+#: code:addons/stock_picking_invoicing/models/stock_picking.py:0
 #: model_terms:ir.ui.view,arch_db:stock_picking_invoicing.view_picking_form
+#: model_terms:ir.ui.view,arch_db:stock_picking_invoicing.view_stock_picking_reinvoice
+#, python-format
 msgid "Set to be invoiced"
 msgstr "Faturalanacak olarak ayarla"
 
@@ -551,3 +564,22 @@ msgstr "Bu transferin teslim alınmış bir tedarikçi hareketinin fatura satır
 #, python-format
 msgid "Search the unbilled receipts with = or != a boolean."
 msgstr "Faturasız sevkleri = veya != ile ve bir mantıksal değerle arayın."
+
+#. module: stock_picking_invoicing
+#: model:ir.model,name:stock_picking_invoicing.model_stock_picking_reinvoice
+msgid "Confirm Invoicing a Transfer Again"
+msgstr "Sevkin Yeniden Faturalanmasını Onayla"
+
+#. module: stock_picking_invoicing
+#: model:ir.model.fields,field_description:stock_picking_invoicing.field_stock_picking_reinvoice__invoice_names
+msgid "Existing Invoices"
+msgstr "Mevcut Faturalar"
+
+#. module: stock_picking_invoicing
+#: model_terms:ir.ui.view,arch_db:stock_picking_invoicing.view_stock_picking_reinvoice
+msgid ""
+"This transfer already has an invoice. If you continue, the same goods can "
+"be invoiced again."
+msgstr ""
+"Bu sevkin zaten faturası var. Devam ederseniz aynı ürünler yeniden "
+"faturalanabilir."

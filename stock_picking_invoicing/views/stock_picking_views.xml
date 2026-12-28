@@ -93,12 +93,12 @@
             </xpath>
             <button name="%(stock.act_stock_return_picking)d" position="after">
                 <button
-                    name="set_to_be_invoiced"
+                    name="action_set_to_be_invoiced"
                     type="object"
                     string="Set to be invoiced"
-                    attrs="{'invisible':['|', '|',
+                    attrs="{'invisible':['|',
                          ('invoice_state', 'not in', ('invoiced', 'none')),
-                         ('invoice_ids', '=', True), ('state', '=', 'cancel')]}"
+                         ('state', '=', 'cancel')]}"
                 />
 
                 <button

@@ -60,6 +60,32 @@ class StockPicking(models.Model):
         self._set_as_2binvoiced()
         self.mapped("move_ids")._set_as_2binvoiced()
 
+    def action_set_to_be_invoiced(self):
+        """
+        Form button: ask first when the transfer already has an invoice, as the
+        quick invoice button would then bill the same goods a second time.
+        """
+        self.ensure_one()
+        self.check_access_rights("write")
+        self.check_access_rule("write")
+        # A warehouse user may press the button without access to invoices.
+        invoices = self.sudo().invoice_ids.filtered(lambda i: i.state != "cancel")
+        if not invoices:
+            return self.set_to_be_invoiced()
+        return {
+            "name": _("Set to be invoiced"),
+            "type": "ir.actions.act_window",
+            "res_model": "stock.picking.reinvoice",
+            "view_mode": "form",
+            "target": "new",
+            "context": {
+                "default_picking_id": self.id,
+                "default_invoice_names": ", ".join(
+                    invoice._get_move_display_name() for invoice in invoices
+                ),
+            },
+        }
+
     def set_as_invoiced(self):
         """
         Button to set Invoice State to Invoiced.

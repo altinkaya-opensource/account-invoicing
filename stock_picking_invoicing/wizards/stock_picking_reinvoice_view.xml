@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <record id="view_stock_picking_reinvoice" model="ir.ui.view">
+        <field name="name">stock.picking.reinvoice.form</field>
+        <field name="model">stock.picking.reinvoice</field>
+        <field name="arch" type="xml">
+            <form>
+                <p>
+                    This transfer already has an invoice. If you continue, the same goods can be invoiced again.
+                </p>
+                <group>
+                    <field name="picking_id" invisible="1" />
+                    <field name="invoice_names" />
+                </group>
+                <footer>
+                    <button
+                        name="action_confirm"
+                        string="Set to be invoiced"
+                        type="object"
+                        class="btn-primary"
+                    />
+                    <button string="Cancel" class="btn-secondary" special="cancel" />
+                </footer>
+            </form>
+        </field>
+    </record>
+</odoo>
